@@ -1,6 +1,7 @@
 import { STAGE_IDS, type StageId } from "@/data/model";
 
-const PATCH_KEY = "seed-to-seed-patch";
+const PATCH_KEY = "berry-bush-patch";
+const LEGACY_PATCH_KEY = "seed-to-seed-patch";
 
 export type PatchEntry = {
   key: string;
@@ -30,11 +31,14 @@ function isEntry(value: unknown): value is PatchEntry {
 
 export function loadPatch(): PatchEntry[] {
   try {
-    const raw = localStorage.getItem(PATCH_KEY);
+    const current = localStorage.getItem(PATCH_KEY);
+    const raw = current ?? localStorage.getItem(LEGACY_PATCH_KEY);
     if (!raw) return [];
     const parsed: unknown = JSON.parse(raw);
     if (!Array.isArray(parsed)) return [];
-    return parsed.filter(isEntry);
+    const entries = parsed.filter(isEntry);
+    if (!current) localStorage.setItem(PATCH_KEY, JSON.stringify(entries));
+    return entries;
   } catch {
     return [];
   }
