@@ -332,7 +332,7 @@ function PreviewHostBridge() {
 	return null;
 }
 var styles_default = "/assets/styles-CURnFyfh.css";
-var APP_NAME = "The Education Revolution";
+var APP_NAME = "Blue and the Awesome Dudes Mini Field Guides";
 var Route$1 = createRootRoute({
 	head: () => ({
 		meta: [
@@ -344,7 +344,7 @@ var Route$1 = createRootRoute({
 			{ title: APP_NAME },
 			{
 				name: "description",
-				content: "The Education Revolution, Volume 10: Berry Bushes: Cutting to Harvest. A free berry bush guide by Blue and the Awesome Dudes."
+				content: "Blue and the Awesome Dudes Mini Field Guides, Volume 10: Berry Bushes: Cutting to Harvest. A free berry bush guide by Blue and the Awesome Dudes."
 			},
 			{
 				name: "theme-color",

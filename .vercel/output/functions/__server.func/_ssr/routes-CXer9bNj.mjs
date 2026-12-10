@@ -1726,7 +1726,7 @@ function AlmanacApp() {
 						onClick: () => open("cover"),
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 							className: "block font-display text-base leading-tight",
-							children: "The Education Revolution"
+							children: "Blue and the Awesome Dudes Mini Field Guides"
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 							className: "text-xs tracking-wide text-muted",
 							children: "Vol. 10 · Berry Bushes: Cutting to Harvest"
@@ -1809,7 +1809,7 @@ function Cover({ onOpen }) {
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
 						className: "font-display text-5xl leading-[0.95] font-medium sm:text-6xl",
-						children: "The Education Revolution"
+						children: "Blue and the Awesome Dudes Mini Field Guides"
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 						className: "mt-4 font-display text-3xl leading-tight font-medium text-paper",
@@ -1887,7 +1887,7 @@ function Contents({ page, query, setQuery, open }) {
 				onClick: () => open("cover"),
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 					className: "block font-display text-xl leading-tight",
-					children: "The Education Revolution"
+					children: "Blue and the Awesome Dudes Mini Field Guides"
 				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 					className: "text-xs text-muted",
 					children: "Vol. 10 · Blue and the Awesome Dudes"
@@ -2939,7 +2939,7 @@ function About({ open }) {
 				kicker: `Chapter ${readingOrder().indexOf("about") + 1}`,
 				title: "About and disclaimer"
 			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "This pocket guide is for learning. Gardens, weather, and people differ. Check with your local county extension office and your state's plant rules. Never eat a wild plant you cannot identify for certain. Blue and the Awesome Dudes are not responsible for injury, illness, or crop loss. Part of The Education Revolution pocket guide series." }),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "This pocket guide is for learning. Gardens, weather, and people differ. Check with your local county extension office and your state's plant rules. Never eat a wild plant you cannot identify for certain. Blue and the Awesome Dudes are not responsible for injury, illness, or crop loss. Part of the Blue and the Awesome Dudes Mini Field Guides series." }),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Pager, {
 				page: "about",
 				open

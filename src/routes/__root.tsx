@@ -3,7 +3,7 @@ import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
 
-const APP_NAME = "Volume 10: Berry Bushes (The Education Revolution)";
+const APP_NAME = "Volume 10: Berry Bushes (Blue and the Awesome Dudes Mini Field Guides)";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -14,7 +14,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "The Education Revolution, Volume 10: Berry Bushes: Cutting to Harvest. A free berry bush guide by Blue and the Awesome Dudes.",
+          "Blue and the Awesome Dudes Mini Field Guides, Volume 10: Berry Bushes: Cutting to Harvest. A free berry bush guide by Blue and the Awesome Dudes.",
       },
       { name: "theme-color", content: "#243f32" },
     ],

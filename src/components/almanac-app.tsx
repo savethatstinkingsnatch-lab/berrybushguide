@@ -101,7 +101,7 @@ export function AlmanacApp() {
             <Menu className="size-5" aria-hidden="true" />
           </button>
           <button type="button" className="min-h-11 text-left" onClick={() => open("cover")}>
-            <span className="block font-display text-base leading-tight">The Education Revolution</span>
+            <span className="block font-display text-base leading-tight">Blue and the Awesome Dudes Mini Field Guides</span>
             <span className="text-xs tracking-wide text-muted">Vol. 10 · Berry Bushes: Cutting to Harvest</span>
           </button>
         </header>
@@ -158,7 +158,7 @@ function Cover({ onOpen }: { onOpen: () => void }) {
             Sixteen bushes
           </p>
           <p className="mb-3 text-sm text-mist">Pocket Guide, Volume 10</p>
-          <h1 className="font-display text-5xl leading-[0.95] font-medium sm:text-6xl">The Education Revolution</h1>
+          <h1 className="font-display text-5xl leading-[0.95] font-medium sm:text-6xl">Blue and the Awesome Dudes Mini Field Guides</h1>
           <p className="mt-4 font-display text-3xl leading-tight font-medium text-paper">
             Berry Bushes: Cutting to Harvest
           </p>
@@ -227,7 +227,7 @@ function Contents({
   return (
     <nav aria-label="Contents" className="px-3 py-4">
       <button type="button" className="mb-3 min-h-11 px-2 text-left" onClick={() => open("cover")}>
-        <span className="block font-display text-xl leading-tight">The Education Revolution</span>
+        <span className="block font-display text-xl leading-tight">Blue and the Awesome Dudes Mini Field Guides</span>
         <span className="text-xs text-muted">Vol. 10 · Blue and the Awesome Dudes</span>
       </button>
       <label className="mb-4 block px-2">
@@ -1198,8 +1198,7 @@ function About({ open }: { open: (id: PageId) => void }) {
       <p>
         This pocket guide is for learning. Gardens, weather, and people differ. Check with your local county
         extension office and your state's plant rules. Never eat a wild plant you cannot identify for certain.
-        Blue and the Awesome Dudes are not responsible for injury, illness, or crop loss. Part of The Education
-        Revolution pocket guide series.
+        Blue and the Awesome Dudes are not responsible for injury, illness, or crop loss. Part of the Blue and the Awesome Dudes Mini Field Guides series.
       </p>
       <Pager page="about" open={open} />
     </article>
